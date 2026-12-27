@@ -1,5 +1,6 @@
 import {BaseComponent, Prettify, WithMultiple} from '../base';
 import {
+  AutoComplete,
   ClearOnHide,
   Description,
   FAQItems,
@@ -115,6 +116,7 @@ export type DateComponentSchema = Prettify<
     Hidden &
     ClearOnHide &
     IsSensitiveData &
+    AutoComplete &
     ReadOnly &
     Conditional &
     Validation<'required' | 'minDate' | 'maxDate'> &
