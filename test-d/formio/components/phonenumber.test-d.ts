@@ -118,7 +118,7 @@ expectNotAssignable<PhoneNumberComponentSchema>({
   key: 'someInput',
   label: 'Some input',
   validate: {
-    maxLength: 100,
+    max: 100,
   },
 } as const);
 

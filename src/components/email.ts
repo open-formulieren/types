@@ -50,7 +50,7 @@ export type EmailComponentSchema = Prettify<
        */
       confirmationRecipient?: boolean;
     } & Conditional &
-    Validation<'required'> &
+    Validation<'required' | 'maxLength'> &
     Registration &
     OFExtensions<'label' | 'description' | 'tooltip', EmailExtensions> &
     // Unfortunately, this results in a top-level union and there's nothing we can do
