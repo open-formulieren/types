@@ -34,7 +34,7 @@ export type PhoneNumberComponentSchema = Prettify<
     IsSensitiveData &
     AutoComplete &
     Conditional &
-    Validation<'required' | 'pattern'> &
+    Validation<'required' | 'pattern' | 'maxLength'> &
     Registration &
     OFExtensions<'label' | 'description' | 'tooltip'> &
     // Unfortunately, this results in a top-level union and there's nothing we can do
